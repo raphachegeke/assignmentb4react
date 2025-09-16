@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Quick Programming Notes — Léo</title>
+  <title>Programming Assignment Notes — Léo</title>
   <style>
     :root{--bg:#0f1724;--card:#0b1220;--muted:#94a3b8;--accent:#60a5fa;--glass:rgba(255,255,255,0.03)}
     body{font-family:Inter,ui-sans-serif,system-ui,Segoe UI,Roboto,Helvetica,Arial; background:linear-gradient(180deg,#061022 0%, #0b1220 100%); color:#e6eef8; margin:0; padding:36px;}
@@ -28,25 +28,23 @@
     <header>
       <div class="logo">L</div>
       <div>
-        <h1>Quick Programming Notes</h1>
-        <p class="lead">Short, copy-paste ready notes — written like me. (Keep it clean, use it in docs or school.)</p>
+        <h1>Programming Assignment Notes</h1>
+        <p class="lead">Answers to all the assignment questions, neatly organized.</p>
       </div>
     </header>
 
     <section class="card">
-      <h2>Module vs Library</h2>
-      <p class="muted">Simple summary</p>
-      <p><strong>Module</strong> — a single file (or small unit) that exports functions, classes, or variables you can import. Think: one tool.</p>
-      <p><strong>Library</strong> — a collection of modules packaged together to provide broader functionality. Think: toolbox (many tools).</p>
+      <h2>1. Difference between Module and Library</h2>
+      <p><strong>Module</strong> — a single file (or small unit) with functions, classes, or variables to import. Like one tool.</p>
+      <p><strong>Library</strong> — a collection of modules bundled together for broader functionality. Like a toolbox.</p>
       <ul>
-        <li><strong>Example (JS):</strong> module = <code>utils.js</code>, library = <code>lodash</code></li>
-        <li><strong>Analogy:</strong> Module = hammer. Library = entire toolbox.</li>
+        <li>Example: Python <code>math</code> is a module, NumPy is a library.</li>
+        <li>Analogy: Module = hammer, Library = full toolbox.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>npm Cheat Sheet</h2>
-      <p class="muted">Most used commands</p>
+      <h2>2. Common npm Commands</h2>
       <pre><code>// Init
 npm init            # create package.json
 npm init -y         # create with defaults
@@ -54,51 +52,41 @@ npm init -y         # create with defaults
 // Install
 npm install <pkg>   # install locally
 npm install -g <pkg># install globally
-npm install         # install deps from package.json
+npm install         # install all deps
 npm uninstall <pkg> # remove package
 
 // Dev / prod deps
-npm install <pkg> --save-dev   # devDependencies
-npm install <pkg> --save       # dependencies (default)
+npm install <pkg> --save-dev
+npm install <pkg> --save
 
 // Scripts
 npm run <script>    # run scripts from package.json
 
 // Other
-npx <pkg>           # run package without global install
-npm outdated        # check for old packages
-npm update          # update packages
-npm list            # list installed packages
+npx <pkg>           # run without global install
+npm outdated        # check outdated
+npm update          # update deps
+npm list            # list installed
 </code></pre>
     </section>
 
     <section class="card">
-      <h2>Infinite Loop</h2>
-      <p class="muted">What it is and how to stop it</p>
-      <p>An <strong>infinite loop</strong> runs forever because its exit condition never becomes true.</p>
+      <h2>3. What is an Infinite Loop?</h2>
+      <p>An <strong>infinite loop</strong> happens when code runs forever because the exit condition never becomes true.</p>
       <pre><code>// JavaScript example
 while (true) {
-  console.log('This never stops');
-}
-
-// Safer example with break
-let i = 0;
-while (true) {
-  if (i >= 5) break; // exit condition
-  console.log(i);
-  i++;
+  console.log("This never stops");
 }
 </code></pre>
       <ul>
-        <li>Common causes: missing counter, wrong condition, logic bug.</li>
-        <li>Use <code>break</code>, proper counters, timeouts, or max-iteration guards to protect your loop.</li>
+        <li>Causes: missing counter, wrong condition, logic bug.</li>
+        <li>Fix: use <code>break</code>, correct counters, or max-iteration guards.</li>
       </ul>
     </section>
 
     <section class="card">
-      <h2>What is XML?</h2>
-      <p class="muted">Quick definition</p>
-      <p><strong>XML</strong> (eXtensible Markup Language) is a text format for storing and transporting data. Tags are user-defined and describe the data.</p>
+      <h2>4. What is XML?</h2>
+      <p><strong>XML</strong> (eXtensible Markup Language) is a text-based format for storing and transporting data. Tags are user-defined.</p>
       <pre><code>&lt;student&gt;
   &lt;name&gt;Léo&lt;/name&gt;
   &lt;age&gt;18&lt;/age&gt;
@@ -108,12 +96,11 @@ while (true) {
     </section>
 
     <section class="card">
-      <h2>XML vs HTML</h2>
-      <p class="muted">Side-by-side</p>
+      <h2>5. Difference between XML and HTML</h2>
       <ul>
-        <li><strong>Purpose:</strong> XML = data transport; HTML = page display.</li>
-        <li><strong>Tags:</strong> XML = custom tags; HTML = predefined tags.</li>
-        <li><strong>Focus:</strong> XML = meaning of data; HTML = presentation/structure.</li>
+        <li><strong>Purpose:</strong> XML = data storage/transport, HTML = page structure/display.</li>
+        <li><strong>Tags:</strong> XML = custom tags, HTML = predefined tags.</li>
+        <li><strong>Focus:</strong> XML = meaning of data, HTML = presentation.</li>
       </ul>
       <pre><code><!-- XML (data) -->
 &lt;book&gt;
@@ -127,7 +114,7 @@ while (true) {
 </code></pre>
     </section>
 
-    <footer>Notes by Léo • Clean, short, ready to paste</footer>
+    <footer>Prepared by Léo — Assignment submission</footer>
   </div>
 </body>
 </html>
